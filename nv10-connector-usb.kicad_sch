@@ -1,0 +1,3507 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7f27da44-2870-4e79-bab2-f0a7aa878bb0")
+	(paper "A4")
+	(title_block
+		(title "NV10 USB Connector")
+		(date "2026-08-12")
+		(rev "1")
+		(company "Datakonsulten Sverige AB")
+	)
+	(lib_symbols
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x18_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x18_Socket"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x18, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x18_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 20.32) (xy -0.508 20.32)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 17.78) (xy -0.508 17.78)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 15.24) (xy -0.508 15.24)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 12.7) (xy -0.508 12.7)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 10.16) (xy -0.508 10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 7.62) (xy -0.508 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -10.16) (xy -0.508 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -12.7) (xy -0.508 -12.7)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -15.24) (xy -0.508 -15.24)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -17.78) (xy -0.508 -17.78)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -20.32) (xy -0.508 -20.32)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -22.86) (xy -0.508 -22.86)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 19.812)
+					(mid -0.5058 20.32)
+					(end 0 20.828)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 17.272)
+					(mid -0.5058 17.78)
+					(end 0 18.288)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 14.732)
+					(mid -0.5058 15.24)
+					(end 0 15.748)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 12.192)
+					(mid -0.5058 12.7)
+					(end 0 13.208)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 9.652)
+					(mid -0.5058 10.16)
+					(end 0 10.668)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 7.112)
+					(mid -0.5058 7.62)
+					(end 0 8.128)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -10.668)
+					(mid -0.5058 -10.16)
+					(end 0 -9.652)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -13.208)
+					(mid -0.5058 -12.7)
+					(end 0 -12.192)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -15.748)
+					(mid -0.5058 -15.24)
+					(end 0 -14.732)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -18.288)
+					(mid -0.5058 -17.78)
+					(end 0 -17.272)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -20.828)
+					(mid -0.5058 -20.32)
+					(end 0 -19.812)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -23.368)
+					(mid -0.5058 -22.86)
+					(end 0 -22.352)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 20.32 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 17.78 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 15.24 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 12.7 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 3.81)
+					(name "Pin_14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -15.24 0)
+					(length 3.81)
+					(name "Pin_15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -17.78 0)
+					(length 3.81)
+					(name "Pin_16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -20.32 0)
+					(length 3.81)
+					(name "Pin_17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -22.86 0)
+					(length 3.81)
+					(name "Pin_18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:USB_B"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -5.08 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "USB_B"
+				(at -5.08 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB Type B connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector USB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "USB*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_B_0_1"
+				(rectangle
+					(start -5.08 -7.62)
+					(end 5.08 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.064 4.318) (xy -2.286 4.318) (xy -2.286 5.715) (xy -2.667 6.096) (xy -3.683 6.096) (xy -4.064 5.715)
+						(xy -4.064 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.81 5.588)
+					(end -2.54 4.572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -3.81 2.159)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 2.159) (xy 0.635 2.159)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.635 3.429)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.127 -7.62)
+					(end 0.127 -6.858)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.254 1.27)
+					(end -0.508 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 5.08 4.953)
+					(end 4.318 5.207)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 -0.127)
+					(end 4.318 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 -2.667)
+					(end 4.318 -2.413)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_B_1_1"
+				(pin power_out line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "Shield"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+12V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+12V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+12V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+12V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VBUS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "PIN 3 +12V"
+		(exclude_from_sim no)
+		(at 203.708 73.914 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fe72fbac-9138-481b-aaf7-e3580ba3d873")
+	)
+	(junction
+		(at 91.44 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2aee1b60-88ed-4611-96b3-e35cbb5380db")
+	)
+	(junction
+		(at 166.37 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b47a25e-3599-4606-9714-86a6d0df46c5")
+	)
+	(junction
+		(at 166.37 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8af6a45-eafe-4453-9102-74fa65f78723")
+	)
+	(no_connect
+		(at 190.5 96.52)
+		(uuid "0ae6ac5b-1731-4d9f-8255-655e91613920")
+	)
+	(no_connect
+		(at 190.5 68.58)
+		(uuid "12aaf549-2713-4298-9595-f4cbe017860c")
+	)
+	(no_connect
+		(at 190.5 99.06)
+		(uuid "1bcbb6c2-c6a5-4842-91a7-5fab02012730")
+	)
+	(no_connect
+		(at 190.5 106.68)
+		(uuid "274adc32-b41e-4574-b632-f98bbd4acb79")
+	)
+	(no_connect
+		(at 190.5 93.98)
+		(uuid "637495b5-ec18-400f-be1e-038063cbd03f")
+	)
+	(no_connect
+		(at 190.5 81.28)
+		(uuid "bce51f53-52c4-4204-8be1-1f205b21e2a9")
+	)
+	(no_connect
+		(at 190.5 111.76)
+		(uuid "bd42450f-6108-40f4-8df4-170b4116422e")
+	)
+	(no_connect
+		(at 190.5 91.44)
+		(uuid "dade2500-68ed-42a2-a51c-58fb7a91b4bb")
+	)
+	(no_connect
+		(at 190.5 104.14)
+		(uuid "e4aced74-a997-487d-866f-c301182224da")
+	)
+	(no_connect
+		(at 190.5 88.9)
+		(uuid "e73102fc-b39f-4f84-a17c-3420da999a5e")
+	)
+	(no_connect
+		(at 190.5 71.12)
+		(uuid "f2525d41-424e-45d6-9b78-c68e047af61a")
+	)
+	(no_connect
+		(at 190.5 109.22)
+		(uuid "fa53eaf7-07de-4129-a12a-5e749494e80f")
+	)
+	(no_connect
+		(at 190.5 101.6)
+		(uuid "faebd7b4-e9c9-49db-96ee-df7b8507cc65")
+	)
+	(wire
+		(pts
+			(xy 161.29 86.36) (xy 166.37 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b62c00e-6c17-49d2-89d7-df1f9ddf56e1")
+	)
+	(wire
+		(pts
+			(xy 171.45 80.01) (xy 171.45 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f071eac-540e-4696-8d2c-3d0071e21988")
+	)
+	(wire
+		(pts
+			(xy 171.45 81.28) (xy 185.42 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "165538ea-752c-49d5-b3ad-452de7f6f292")
+	)
+	(wire
+		(pts
+			(xy 166.37 86.36) (xy 168.91 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18f9cfd9-9198-463f-aaa1-ea2161fba4ea")
+	)
+	(wire
+		(pts
+			(xy 166.37 73.66) (xy 166.37 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a6f1455-84cc-4d6d-ab08-72f48d312835")
+	)
+	(wire
+		(pts
+			(xy 91.44 114.3) (xy 91.44 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b372810-8dad-4454-b7c6-c05c4f3f49e7")
+	)
+	(wire
+		(pts
+			(xy 106.68 95.25) (xy 106.68 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24f03d6d-861c-4c58-a606-c3fc64bef6e5")
+	)
+	(wire
+		(pts
+			(xy 99.06 106.68) (xy 128.27 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a4b0fd7-96db-44ce-9507-958cdd3419bd")
+	)
+	(wire
+		(pts
+			(xy 171.45 83.82) (xy 190.5 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "335c9bab-c32c-4df7-a2b0-b81811018c7d")
+	)
+	(wire
+		(pts
+			(xy 156.21 69.85) (xy 156.21 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34cbce2e-6812-4376-b142-4714f976577b")
+	)
+	(wire
+		(pts
+			(xy 166.37 86.36) (xy 166.37 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "413c79af-cd4c-46f1-965c-46ea4f18cacf")
+	)
+	(wire
+		(pts
+			(xy 185.42 81.28) (xy 185.42 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a375f39-8b89-43db-bb48-35082a0442ec")
+	)
+	(wire
+		(pts
+			(xy 185.42 78.74) (xy 190.5 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d098f59-2d9b-4e50-bf62-a0a47f44901f")
+	)
+	(wire
+		(pts
+			(xy 128.27 106.68) (xy 128.27 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53499b19-f897-4b93-9355-f1270751df15")
+	)
+	(wire
+		(pts
+			(xy 171.45 99.06) (xy 171.45 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53a86238-98bf-497c-b738-8230707bab69")
+	)
+	(wire
+		(pts
+			(xy 161.29 83.82) (xy 166.37 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a7268a8-ddb1-4e2f-8cbb-3811a5c05ddc")
+	)
+	(wire
+		(pts
+			(xy 125.73 99.06) (xy 125.73 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ddd002c-b3a3-4504-9cad-8f704456c85e")
+	)
+	(wire
+		(pts
+			(xy 173.99 86.36) (xy 190.5 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64b81e7a-b84e-4272-8d5b-d10b9244d250")
+	)
+	(wire
+		(pts
+			(xy 125.73 99.06) (xy 171.45 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82204942-ffe4-4830-bc62-666dff351577")
+	)
+	(wire
+		(pts
+			(xy 91.44 116.84) (xy 88.9 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e420d29-6685-4f7e-ae19-776aaa8575a4")
+	)
+	(wire
+		(pts
+			(xy 125.73 104.14) (xy 99.06 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9246d7da-1a73-4e2a-b660-64138aba9f33")
+	)
+	(wire
+		(pts
+			(xy 99.06 99.06) (xy 106.68 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9778e35c-e4cc-472e-86ec-139225222b7e")
+	)
+	(wire
+		(pts
+			(xy 168.91 86.36) (xy 168.91 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a70c36a-9138-4198-8dc7-9781a366e030")
+	)
+	(wire
+		(pts
+			(xy 88.9 116.84) (xy 88.9 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dcb4e8b-a554-484c-8122-1597727275ad")
+	)
+	(wire
+		(pts
+			(xy 173.99 101.6) (xy 173.99 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b548ca0d-6fe4-44e3-8d49-e5e2b2e4e7b0")
+	)
+	(wire
+		(pts
+			(xy 166.37 73.66) (xy 190.5 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbd45cf5-128b-45a9-9685-a55f67d39a55")
+	)
+	(wire
+		(pts
+			(xy 91.44 116.84) (xy 91.44 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d69faa2c-5839-455c-ad4c-1e1ed9dd9a1a")
+	)
+	(wire
+		(pts
+			(xy 156.21 73.66) (xy 166.37 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1d22d49-8759-4ead-bda3-26f1325f2262")
+	)
+	(wire
+		(pts
+			(xy 128.27 101.6) (xy 173.99 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecc9fd99-c06e-49d8-8e8b-87982e8e9cd7")
+	)
+	(wire
+		(pts
+			(xy 168.91 76.2) (xy 190.5 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee1acdfc-1aba-4ece-ad02-f8156aa96d6b")
+	)
+	(image
+		(at 160.02 181.61)
+		(scale 0.106666)
+		(uuid "0a30c180-6189-4a1e-b7a5-c6b07246ff05")
+		(data "/9j/4AAQSkZJRgABAQEAYABgAAD/4QC8RXhpZgAASUkqAAgAAAAGABIBAwABAAAAAQAAABoBBQAB"
+			"AAAAVgAAABsBBQABAAAAXgAAACgBAwABAAAAAgAAABMCAwABAAAAAQAAAGmHBAABAAAAZgAAAAAA"
+			"AABgAAAAAQAAAGAAAAABAAAABgAAkAcABAAAADAyMTABkQcABAAAAAECAwAAoAcABAAAADAxMDAB"
+			"oAMAAQAAAP//AAACoAMAAQAAADgEAAADoAMAAQAAADgEAAAAAAAA/+EOTGh0dHA6Ly9ucy5hZG9i"
+			"ZS5jb20veGFwLzEuMC8APD94cGFja2V0IGJlZ2luPSfvu78nIGlkPSdXNU0wTXBDZWhpSHpyZVN6"
+			"TlRjemtjOWQnPz4KPHg6eG1wbWV0YSB4bWxuczp4PSdhZG9iZTpuczptZXRhLyc+CjxyZGY6UkRG"
+			"IHhtbG5zOnJkZj0naHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyc+"
+			"CgogPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9JycKICB4bWxuczpBdHRyaWI9J2h0dHA6Ly9u"
+			"cy5hdHRyaWJ1dGlvbi5jb20vYWRzLzEuMC8nPgogIDxBdHRyaWI6QWRzPgogICA8cmRmOlNlcT4K"
+			"ICAgIDxyZGY6bGkgcmRmOnBhcnNlVHlwZT0nUmVzb3VyY2UnPgogICAgIDxBdHRyaWI6Q3JlYXRl"
+			"ZD4yMDI1LTAzLTA4PC9BdHRyaWI6Q3JlYXRlZD4KICAgICA8QXR0cmliOkV4dElkPmYwM2ZmYjVj"
+			"LTljNjUtNGFiNC05MzI5LTc0ZDQ4OTk5ZWU0MzwvQXR0cmliOkV4dElkPgogICAgIDxBdHRyaWI6"
+			"RmJJZD41MjUyNjU5MTQxNzk1ODA8L0F0dHJpYjpGYklkPgogICAgIDxBdHRyaWI6VG91Y2hUeXBl"
+			"PjI8L0F0dHJpYjpUb3VjaFR5cGU+CiAgICA8L3JkZjpsaT4KICAgPC9yZGY6U2VxPgogIDwvQXR0"
+			"cmliOkFkcz4KIDwvcmRmOkRlc2NyaXB0aW9uPgoKIDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0"
+			"PScnCiAgeG1sbnM6ZGM9J2h0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvJz4KICA8ZGM6"
+			"dGl0bGU+CiAgIDxyZGY6QWx0PgogICAgPHJkZjpsaSB4bWw6bGFuZz0neC1kZWZhdWx0Jz5EYXRh"
+			"a29uc3VsdGVuIExvZ28gU2hvcnQgLSAxPC9yZGY6bGk+CiAgIDwvcmRmOkFsdD4KICA8L2RjOnRp"
+			"dGxlPgogPC9yZGY6RGVzY3JpcHRpb24+CgogPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9JycK"
+			"ICB4bWxuczpwZGY9J2h0dHA6Ly9ucy5hZG9iZS5jb20vcGRmLzEuMy8nPgogIDxwZGY6QXV0aG9y"
+			"PlNpbmlzaGEgU3RvamNoZXZza2k8L3BkZjpBdXRob3I+CiA8L3JkZjpEZXNjcmlwdGlvbj4KCiA8"
+			"cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0nJwogIHhtbG5zOnhtcD0naHR0cDovL25zLmFkb2Jl"
+			"LmNvbS94YXAvMS4wLyc+CiAgPHhtcDpDcmVhdG9yVG9vbD5DYW52YSAoUmVuZGVyZXIpIGRvYz1E"
+			"QUdXTUFuZkxXbyB1c2VyPVVBRUM0eFVpRVU4IGJyYW5kPUJBRUM0Mkx5UDJBIHRlbXBsYXRlPTwv"
+			"eG1wOkNyZWF0b3JUb29sPgogPC9yZGY6RGVzY3JpcHRpb24+CjwvcmRmOlJERj4KPC94OnhtcG1l"
+			"dGE+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg"
+			"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCjw/eHBhY2tldCBlbmQ9J3cnPz7/2wBD"
+			"AAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8t"
+			"MC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgo"
+			"KCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAQ4BDgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAA"
+			"AAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKB"
+			"kaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZn"
+			"aGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT"
+			"1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcI"
+			"CQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAV"
+			"YnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6"
+			"goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk"
+			"5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD32iiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii"
+			"gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA"
+			"CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK"
+			"KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo"
+			"ooAKKKKACiiigAooooAKKKKACiiigAooooAKKqatdGy0+a4AyUUnFeRv8XLhXYfZ14OOgrsw2ArY"
+			"pN0lexzV8XToNKo9z2eivF/+FvXH/Puv5Cj/AIW9cf8APuv5Cur+xcX/ACmH9p4fue0UV4v/AMLe"
+			"uP8An3X8hR/wt64/591/IUf2Li/5Q/tPD9z2iivF/wDhb1x/z7r+Qo/4W9cf8+6/kKP7Fxf8of2n"
+			"h+57RRXi/wDwt64/591/IUf8LeuP+fdfyFH9i4v+UP7Tw/c9oorxf/hb1x/z7r+Qo/4W9cf8+6/k"
+			"KP7Fxf8AKH9p4fue0UV4v/wt64/591/IUf8AC3rj/n3X8hR/YuL/AJQ/tPD9z2iivF/+FvXH/Puv"
+			"5Cj/AIW9cf8APuv5Cj+xcX/KH9p4fue0UV4v/wALeuP+fdfyFH/C3rj/AJ91/IUf2Li/5Q/tPD9z"
+			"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"
+			"RRQAUUUUAFd58Kdfm0/XYrV5D5EzBdpNcHU9hctaXkU6feRsisMTRVelKm+prQqulUU10PrpSGUM"
+			"OhGaWsvwzerqGjW06nOUAP1xWpX5vOLhJxfQ+0jJSSaCiiipKCiiigDwP9o7/X2f0P8AOvDa9y/a"
+			"O/19n9D/ADrw2gAooooAKKKKACiiigAooooAKKKKACiiigAr379m8/6Nej/aH/oNeA173+zcf3N6"
+			"P9of+g0Ae50UUUAFFFFABRRRQAV4t+0Lr3k2MOmxPhnzvGa9mmkEUTO3AUZr5D+KOtnWvFNzIGzE"
+			"h2r+HFAHIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFdV8NdDfXfFVrAFyiHzG+gINcrX0N+"
+			"z14f+z6fLqcqfPIRsJHYigD2S2hS3gSKMYRBgCpKKKACiimzOIonkbooLH8KAPIv2g9f+xaRFp0T"
+			"4mnw34A4NfOFdp8WtcbW/F104bMMTFY/YcVxdABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQB"
+			"03w80Zta8T2dvtym8FvpX2FZQLbWkMKDARQv5CvFP2ePD2yCbVpk+98iZ9j1r3GgAooooAKKKKAC"
+			"iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDK8U/wDI"
+			"Cu/9w/yr5Um/1r/U19V+Kf8AkBXf+4f5V8qTf61/qa+s4c+Cfqj5/OviiNooor6U8QKKKKACiiig"
+			"AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAC"
+			"iiigD3X4Jat9p0mSydstD8wz7mvTa8J+CM+zWZY8/fAr3avgs5pKnipW66n1mW1HPDq/QKKKK8s7"
+			"wooooA8D/aO/19n9D/OvDa9y/aO/19n9D/OvDaACiiigAooooAKKKKACiiigAooooAKKKKACveP2"
+			"bT8l8P8AaH/oNeD17r+zYeb8f7X/ALLQB7zRRRQAUUUUAFFFFAHHfFbXBofhK7kVts0qFY/rXyLN"
+			"IZZnkY5ZmLH8a9g/aE1/7XqkWnRPmOLDEe5GDXjlABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR"
+			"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"
+			"Y3DcVSooA+1/CmpJqug2l0jA74wTj1xWvXi/7PXiD7RYTaXM+Wj+dc/livaKACiiigAooooAKKKK"
+			"ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAMrxT/yArv8A"
+			"3D/KvlSb/Wv9TX1X4p/5AV3/ALh/lXypN/rX+pr6zhz4J+qPn86+KI2iiivpTxAooooAKKKKACii"
+			"igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK6bw"
+			"DoT63rkMZUmFWBc+1c3GjSOqIMsTgCvoj4W+HF0fRlnlUfaJhkn2615ua4z6rQbW70R24DDe3qpP"
+			"ZHZWkCW1tHDGAFRQOKmoor4Fu7uz65K2gUUUUgCiiigDwP8AaO/19n9D/OvDa9y/aO/19n9D/OvD"
+			"aACiiigAooooAKKKKACiiigAooooAKKKKACvff2bx/o96f8AaH/oNeBV7/8As4D/AES8P+0P/QaA"
+			"Pb6KKKACiiigAooooAK8U/aG0LzbOHUokyUzvIr2usPxppSaz4du7RwDuTI/CgD4toqxqNs9nfTQ"
+			"SLtZGIxVegAooooAKKKKACiiigAooooAKKKKACiiigArsvhTrzaH4stnLERSny2H1IFcbT7eQwzp"
+			"IpwysCKAPumN1kjV0OVYZBp1cd8K9bGs+FLVi2ZIlCN9a7GgAooooA8e/aF0H7XpMOoxJmWHCHHo"
+			"Tk185V9reLdOXVNBu7ZhnKEj64r411izaw1K4tnGDG5WgCnRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQB13ww1ptG8VWkm7EbuFb6V9eW0ont45VOQ6hvzFfC8btG6uhww5Br63+E2urrnhS3fdmS"
+			"P5CPpgUAdrRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR"
+			"RQAUUUUAFFFFAGV4p/5AV3/uH+VfKk3+tf6mvqvxT/yArv8A3D/KvlSb/Wv9TX1nDnwT9UfP518U"
+			"RtFFFfSniBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR"
+			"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"
+			"dFAGZ/YGmf8APnF/3yKP7A0z/nzi/wC+RWnRQBl/2Bpn/PnF/wB8irlnZW9mpW2iWMHsoxViigAo"
+			"oooAKKKKACiiigAooooAKiuraG6j8ueNXT0IzUtFAGX/AGBpn/PnF/3yKX+wNM/584v++RWnRQBm"
+			"f2Bpn/PnF/3yKP7A0z/nzi/75FadFAGZ/YGmf8+cX/fIo/sDTP8Anzi/75FadFAGZ/YGmf8APnF/"
+			"3yKP7A0z/nzi/wC+RWnRQBmf2Bpn/PnF/wB8ij+wNM/584v++RWnRQBmf2Bpn/PnF/3yKP7A0z/n"
+			"zi/75FadFAGZ/YGmf8+cX/fIo/sDTP8Anzi/75FadFAGZ/YGmf8APnF/3yKfDounwyrJFaxq6nII"
+			"UcVoUUAFFFFABRRRQBFc28VzEY50V0PUEZqj/YGmf8+cX/fIrTooAzP7A0z/AJ84v++RR/YGmf8A"
+			"PnF/3yK06KAMz+wNM/584v8AvkUf2Bpn/PnF/wB8itOigDM/sDTP+fOL/vkUf2Bpn/PnF/3yK06K"
+			"AMz+wNM/584v++RR/YGmf8+cX/fIrTooAzP7A0z/AJ84v++RR/YGmf8APnF/3yK06KAMz+wNM/58"
+			"4v8AvkUf2Bpn/PnF/wB8itOigDM/sDTP+fOL/vkUf2Bpn/PnF/3yK06KAM6PRNOjcOlrEGHQhRWj"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR"
+			"RRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFF"
+			"FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU"
+			"AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA"
+			"UUUUAFFFFABRRRQB/9k="
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21a3cd64-a88a-4d51-8810-7cebf74a7e24")
+		(property "Reference" "#PWR01"
+			(at 91.44 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 91.44 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da75debe-a5bb-45f4-bdc9-802ffad92057")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 106.68 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c3f4658-56e3-463a-add6-1b11624802fb")
+		(property "Reference" "#PWR03"
+			(at 106.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 106.68 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 106.68 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30f8039d-1c23-434c-829b-41a4771a0c4f")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 156.21 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ccb713e-03de-4177-917f-2fc20e9b505d")
+		(property "Reference" "J3"
+			(at 154.94 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "12V_CONN"
+			(at 154.94 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Footprints:12V_Soldering_Pads"
+			(at 156.21 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 156.21 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "556d5031-c602-420b-8ae1-aece11588da9")
+		)
+		(pin "2"
+			(uuid "294ee8b9-cc05-4208-afac-04d612535e19")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 156.21 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68e7744f-3067-499e-8c92-12d2bdc7b92e")
+		(property "Reference" "#PWR05"
+			(at 156.21 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 160.02 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 156.21 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d905e6e5-3347-4322-9af0-139edfa907fa")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_B")
+		(at 91.44 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e37e589-2ce7-476e-9ae9-459e7eed068e")
+		(property "Reference" "J1"
+			(at 91.44 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_B"
+			(at 91.44 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Footprints:KUSBX-SMT-BS1N"
+			(at 95.25 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB Type B connector"
+			(at 91.44 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cad3f4d0-8f19-40c0-821f-cca3fa2f0fe6")
+		)
+		(pin "4"
+			(uuid "6c5a8489-d0cd-4dd1-b826-ece682268836")
+		)
+		(pin "2"
+			(uuid "6f8fc704-bd30-4611-a53b-6da51a3cd548")
+		)
+		(pin "SH"
+			(uuid "4b6846be-70d5-40c2-bbe5-d9b95f0a20dc")
+		)
+		(pin "3"
+			(uuid "4f3b1547-20df-4493-aed5-98b8ea09dd5a")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 171.45 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8189c616-15d1-4069-a2eb-28509e3251a7")
+		(property "Reference" "#PWR04"
+			(at 171.45 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 175.514 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 171.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "59110366-4559-4188-b656-7ff4164780ac")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 166.37 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c63ffea5-a8ed-4e68-bf02-ba4bbd840dd5")
+		(property "Reference" "#PWR06"
+			(at 166.37 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 166.37 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0ef08f5-d44a-429e-85b2-2da6a1abd4a3")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x18_Socket")
+		(at 195.58 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e19562ac-5f4d-4139-9ce3-1b7488a39b95")
+		(property "Reference" "J2"
+			(at 196.85 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USB_CONN"
+			(at 196.85 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Vertical"
+			(at 195.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x18, script generated"
+			(at 195.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "65fd2ec3-ba1a-4c9f-bc65-9ad7abbfa184")
+		)
+		(pin "14"
+			(uuid "3b816fe8-736f-4ff3-b791-0aa60ef5298d")
+		)
+		(pin "17"
+			(uuid "d4a1f3b3-e0b8-47d2-93da-25da6d6aab65")
+		)
+		(pin "18"
+			(uuid "6c725e94-e2a3-466f-ba3f-739ad55360b8")
+		)
+		(pin "15"
+			(uuid "1d29676e-f9d9-419a-89a6-a39d44b351ab")
+		)
+		(pin "9"
+			(uuid "446311e4-dc15-453e-9789-a69fb71f9959")
+		)
+		(pin "10"
+			(uuid "8dda9b13-e237-47ab-9e8e-15036af937ca")
+		)
+		(pin "5"
+			(uuid "6dbefb9e-ee14-448d-9ae2-3c8ac6753904")
+		)
+		(pin "11"
+			(uuid "f5f4dfb5-a0b2-4ebd-aaed-3c611c36c151")
+		)
+		(pin "12"
+			(uuid "f24a209e-2762-4f44-a88b-32fe0df1d3a7")
+		)
+		(pin "2"
+			(uuid "a63c8357-e87f-47f7-9ee7-76b655b3c2d2")
+		)
+		(pin "6"
+			(uuid "9bf9218e-d152-40f5-be4e-3a315caa03ad")
+		)
+		(pin "4"
+			(uuid "5deb8a0c-15e3-4554-926a-7235e55b964d")
+		)
+		(pin "1"
+			(uuid "b5faf17f-a05a-4ab5-bba9-06bacce45189")
+		)
+		(pin "7"
+			(uuid "2bd8cbd2-e2e1-4a9b-b9fb-a6d2ab7d6b79")
+		)
+		(pin "3"
+			(uuid "136bcd2f-f175-4d1b-9d01-73ab54f81338")
+		)
+		(pin "13"
+			(uuid "405defbe-2e60-4464-91a9-401f61869ebf")
+		)
+		(pin "16"
+			(uuid "d4bedf19-7681-45e2-aa2f-0301f7da4c04")
+		)
+		(instances
+			(project "nv10-connector-usb"
+				(path "/7f27da44-2870-4e79-bab2-f0a7aa878bb0"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

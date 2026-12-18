@@ -1,0 +1,152 @@
+(footprint "KUSBX-SMT-BS1N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cd3dd528-1547-4531-966b-8799028f9bb2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "KUSBX-SMT-BS1N-W"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "773df695-5997-424f-b965-6e24fce205e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.kycon.com/Catalog_PDF/KUSBX-SMT.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "abfbc952-7f73-428d-9453-8fd6cdce025f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "USB Type A SMD Connector"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "093bcc1b-e5ce-47bf-8488-d58a391ef8de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.75 8.85)
+		(end 5.75 8.85)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.SilkS")
+		(uuid "a442507e-9678-49c4-bf7c-523ff41036a7")
+	)
+	(fp_line
+		(start 0 5.8)
+		(end 0 -8.4)
+		(stroke
+			(width 0.1)
+			(type dash_dot)
+		)
+		(layer "F.Fab")
+		(uuid "ac5ea841-3df8-4d81-be80-a1f8be825e2f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "17cf8629-3d4c-4ec2-9b1a-a87182f8499e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -2.75 0)
+		(size 1.45 1.45)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(uuid "30649c4c-9cd2-40e3-95ce-0520b168ec4f")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.75 0)
+		(size 1.45 1.45)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0eb32f93-19db-4eb4-a75a-873a1ae31034")
+	)
+	(pad "1" smd rect
+		(at 1.875 -7.5)
+		(size 0.7 3.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d08eb1ec-0a35-4a21-bd76-a27d5a505934")
+	)
+	(pad "2" smd rect
+		(at -0.625 -7.5)
+		(size 0.7 3.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e0f22e2b-c280-44dc-a7e9-a21c63f2dc34")
+	)
+	(pad "3" smd rect
+		(at -1.875 -7.5)
+		(size 0.7 3.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ba7e379c-4016-42f6-8a69-352d7ce5a344")
+	)
+	(pad "4" smd rect
+		(at 0.625 -7.5)
+		(size 0.7 3.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "104e3742-34a8-4e46-8e9f-f5df61491c77")
+	)
+	(pad "SH" smd rect
+		(at -6.75 -0.45)
+		(size 2.5 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1d6f9c49-bd4f-4aeb-b82c-2754320e4e86")
+	)
+	(pad "SH" smd rect
+		(at 6.75 -0.45)
+		(size 2.5 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4ac161a5-4207-4110-b43e-327a2a0783ba")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Models/KUSBX-SMT-BS1N-W_C.IGS"
+		(offset
+			(xyz 0 -8.9 5.75)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
